@@ -1,6 +1,8 @@
+package model;
+
 import java.util.List;
 
-public class Inventario extends Producto{
+public class Inventario implements Producto {
     public List<Producto> inventario;
     public void add(Producto producto){
         inventario.add(producto);
@@ -13,4 +15,13 @@ public class Inventario extends Producto{
     }
 
 
+    @Override
+    public String getNombre() {
+        return "";
+    }
+
+    @Override
+    public double getPrecio() {
+        return 0;
+    }
 }
